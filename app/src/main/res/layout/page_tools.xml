@@ -392,7 +392,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Passed to susfs_insmod (default fail_layer=10). Leave empty for none." />
+                    android:text="Passed to susfs_insmod after the module path. Leave empty for no module params." />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
