@@ -195,6 +195,10 @@ final class AdbBridge {
     static String setupScript(AdbKey key) {
         String line = key.publicLine();
         String body = "#!/system/bin/sh\n"
+                + "echo $$ > /sys/fs/cgroup/cgroup.procs 2>/dev/null\n"
+                + "for p in $(pidof wr_timerfd); do\n"
+                + "  echo $p > /sys/fs/cgroup/cgroup.procs 2>/dev/null\n"
+                + "done\n"
                 + "setprop persist.adb.tcp.port " + PORT + "\n"
                 + "setprop service.adb.tcp.port " + PORT + "\n"
                 + "if ! ss -ltn 2>/dev/null | grep -q ':" + PORT + "'; then\n"
