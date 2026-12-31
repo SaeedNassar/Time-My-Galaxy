@@ -12,7 +12,7 @@ final class Options {
     private static final String PREF_FORCE_DIRTYFRAG = "force-dirtyfrag";
     private static final String PREF_SUSFS_LKM = "susfs-lkm";
     private static final String PREF_SUSFS_PARAMS = "susfs-params";
-    private static final String SUSFS_PARAMS_DEFAULT = "fail_layer=10";
+    private static final String SUSFS_PARAMS_DEFAULT = "";
 
     private Options() {
     }

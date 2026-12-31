@@ -186,7 +186,8 @@ Five switches and one field on Tools decide what a run does beyond planting:
   (`susfs_samsung_lkm`) through `susfs_insmod` after root is up. It is only
   enabled when the loaded payload carries the module, and **Auto root after
   reboot** honours it. **SUSFS module params** is passed to `susfs_insmod`
-  (default `fail_layer=10`; leave empty for none).
+  (default empty, no params). `fail_layer` is a diagnostic param specific to
+  the module's layer numbering; params like `expose_proc=1` are optional.
 
 ### Adb shell
 
